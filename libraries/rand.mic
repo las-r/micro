@@ -2,7 +2,7 @@
 // by las-r
 
 func rnext(s)
-    return (s * 1103515243 + 11102011) % 2147483648
+    return (s * 1103515245 + 11102011) % 2147483648
 end
 
 func rrange(s, lo, hi)
