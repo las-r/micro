@@ -20,6 +20,7 @@ print(fact(n))
 Subsets of micro, lacking features present in the standard implementation:
 - [microbe](https://github.com/las-r/microbe): bytecode-esque fork written in Python
 - [micro-jl](https://github.com/las-r/micro-jl): tree-walker fork written in Julia
+- [micro-ts](https://github.com/las-r/micro-ts): tree-walker fork written in TypeScript
 
 Supersets of micro, adding features not present in the standard implementation:
 - [macro](https://github.com/las-r/macro): extension adding for loops, maps, and closures, written in Python
