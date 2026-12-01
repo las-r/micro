@@ -83,11 +83,11 @@ def main():
     nodes = micro.parser.parse(tokens)
     
     env = {
-        "print": print,
-        "input": input,
+        "print": ibprint,
+        "input": ibinput,
         "type": ibtype,
         "conv": ibconv,
-        "len": len,
+        "len": iblen,
         "add": ibadd,
         "del": ibdel
     }
