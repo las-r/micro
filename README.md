@@ -27,6 +27,7 @@ Subsets of micro, lacking features present in the standard implementation:
 
 Supersets of micro, adding features not present in the standard implementation:
 - [macro](https://github.com/las-r/macro): extension adding for loops, maps, and closures, written in Python
+- [tycro](https://github.com/las-r/tycro): hybridly typed fork, written in Python
 
 ## Getting Started
 ```sh
