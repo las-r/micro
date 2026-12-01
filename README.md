@@ -1,7 +1,7 @@
 # micro
 A small, dynamically-typed scripting language with Ruby-like syntax, first-class functions, and arrays.
 
-```
+```micro
 func fact(n)
     if n <= 1
         return 1
@@ -47,7 +47,7 @@ micro yourfile.mic
 There is no boolean type. Comparisons and logic operators produce `int`s (`0` for false, nonzero for true), and `if`/`while` treat any nonzero value as true.
 
 Assigning to a name creates the variable, and comments start with `//`:
-```
+```micro
 x = 10
 name = "micro"
 nums = [1, 2, 3]
@@ -64,7 +64,7 @@ There is no operator precedence besides parentheses. Expressions evaluate strict
 
 ## Control Flow
 ### Conditionals
-```
+```micro
 if x > 0
     print("positive")
 else if x < 0
@@ -73,8 +73,9 @@ else
     print("zero")
 end
 ```
+
 The `else if` chain and final `else` are optional and share a single `end`. `else if` must be written on one line. If `if` starts on the next line, it's a separate nested `if` that needs its own `end`:
-```
+```micro
 if x > 0
     print("positive")
 else
@@ -85,7 +86,7 @@ end
 ```
 
 ### Loops
-```
+```micro
 i = 0
 while i < 5
     print(i)
@@ -93,7 +94,7 @@ while i < 5
 end
 ```
 Use `break` to exit the innermost loop early:
-```
+```micro
 while 1
     if done == 1
         break
@@ -102,7 +103,7 @@ end
 ```
 
 ## Functions
-```
+```micro
 func add(a, b)
     return a + b
 end
@@ -115,14 +116,14 @@ There is no variable shadowing: a function's local environment can read from its
 
 ## Arrays & Indexing
 Arrays are indexed with `:`, and `arr:idx = val` is the only way to mutate an array in place:
-```
+```micro
 nums = [10, 20, 30]
 print(nums:0)  // 10
 nums:1 = 99    // nums is now [10, 99, 30]
 ```
 
 Arrays are copied by value when assigned to a variable or passed to a function:
-```
+```micro
 a = [1, 2, 3]
 b = a
 b:0 = 99
@@ -136,7 +137,7 @@ print(a:0)  // 1; x was a copy of a
 ```
 
 ## Module Imports
-```
+```micro
 import "math.mic"
 
 print(pow(5, 2))
