@@ -19,15 +19,17 @@ Try micro directly in your browser [here](https://las-r.github.io/micro-web/).
 ### Editor Support
 - [VSCode](https://github.com/las-r/micro-vscode)
 
-### Forks
-Subsets of micro, lacking features present in the standard implementation:
-- [microbe](https://github.com/las-r/microbe): bytecode-esque fork written in Python
-- [micro-jl](https://github.com/las-r/micro-jl): tree-walker fork written in Julia
-- [micro-ts](https://github.com/las-r/micro-ts): tree-walker fork written in TypeScript
+### Alternative Implementations
+Equivalents of micro, with roughly the same features as the standard implementation:
+- [micro-ts](https://github.com/las-r/micro-ts): tree-walker; written in TypeScript
 
 Supersets of micro, adding features not present in the standard implementation:
-- [macro](https://github.com/las-r/macro): extension adding for loops, maps, and closures, written in Python
-- [tycro](https://github.com/las-r/tycro): hybridly typed fork, written in Python
+- [macro](https://github.com/las-r/macro): adds for loops, maps, and closures; written in Python
+- [tycro](https://github.com/las-r/tycro): adds hybrid typing; written in Python
+
+Subsets of micro, lacking features present in the standard implementation:
+- [microbe](https://github.com/las-r/microbe): bytecode-esque; written in Python
+- [micro-jl](https://github.com/las-r/micro-jl): tree-walker; written in Julia
 
 ## Getting Started
 ```sh
