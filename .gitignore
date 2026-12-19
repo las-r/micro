@@ -219,6 +219,11 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# Nuitka
+*.build/
+*.dist/
+*.exe
+
 # micro
 *.mic
 !examples/*.mic
