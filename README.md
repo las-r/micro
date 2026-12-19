@@ -32,10 +32,13 @@ Subsets of micro, lacking features present in the standard implementation:
 - [micro-jl](https://github.com/las-r/micro-jl): tree-walker; written in Julia
 
 ## Getting Started
+Use `pip` (requires Python):
 ```sh
 pip install git+https://github.com/las-r/micro
 micro yourfile.mic
 ```
+
+**(Windows only)** Alternatively, download the executable from the [releases](https://github.com/las-r/micro/releases) and put it in your project folder.
 
 ## Syntax & Basics
 ### Data Types & Variables
