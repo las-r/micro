@@ -50,7 +50,7 @@ micro yourfile.mic
 | `arr` | Arrays, written `[1, 2, 3]` |
 | `func` | Functions (first-class) |
 
-There is no boolean type. Comparisons and logic operators produce `int`s (`0` for false, nonzero for true), and `if`/`while` treat any nonzero value as true.
+There is no boolean type. Comparisons and logic operators evaluate to `0` for false and `1` for true. Any value `x` that satisfies `x != 0` is considered truthy.
 
 Assigning to a name creates the variable, and comments start with `//`:
 ```micro
@@ -99,7 +99,7 @@ while i < 5
     i = i + 1
 end
 ```
-Use `break` to exit the innermost loop early:
+Use `break` to exit loops early:
 ```micro
 while 1
     if done == 1
@@ -116,9 +116,9 @@ end
 
 print(add(2, 3))
 ```
-A bare `return` returns nothing. Functions are first-class values (`type(add)` is `"func"`), so they can be passed as arguments or returned from other functions.
+A bare `return` returns nothing. Functions are first-class values (`type(add)` is `"func"`), they can be passed as arguments or returned from other functions.
 
-There is no variable shadowing: a function's local environment can read from its parent environment but cannot modify it.
+There is no variable shadowing, a function's local environment can read from its parent environment but cannot modify it.
 
 ## Arrays & Indexing
 Arrays are indexed with `:`, and `arr:idx = val` is the only way to mutate an array in place:
