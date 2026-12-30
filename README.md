@@ -32,7 +32,7 @@ Subsets of micro, lacking features present in the standard implementation:
 - [micro-jl](https://github.com/las-r/micro-jl): tree-walker; written in Julia
 
 ### Other Forks
-- [mic2py](https://github.com/las-r/mic2py), a micro to Python transpiler; written in Python
+- [mic2py](https://github.com/las-r/mic2py): a micro to Python transpiler; written in Python
 
 ## Getting Started
 Use `pip` (requires Python):
