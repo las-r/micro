@@ -33,6 +33,7 @@ Subsets of micro, lacking features present in the standard implementation:
 
 ### Other Forks
 - [mic2py](https://github.com/las-r/mic2py): a micro to Python transpiler; written in Python
+- [mic2js](https://github.com/las-r/mic2js): a fork of [mic2py](https://github.com/las-r/mic2py) that transpiles to JavaScript; written in Python
 
 ## Getting Started
 Use `pip` (requires Python):
