@@ -13,9 +13,6 @@ n = conv(input("Enter n for n!: "), "int")
 print(fact(n))
 ```
 
-### Online Interpreter
-Try micro directly in your browser [here](https://las-r.github.io/micro-web/).
-
 ### Editor Support
 - [VSCode](https://github.com/las-r/micro-vscode)
 
@@ -36,6 +33,10 @@ Subsets of micro, lacking features present in the standard implementation:
 - [mic2js](https://github.com/las-r/mic2js): a fork of [mic2py](https://github.com/las-r/mic2py) that transpiles to JavaScript; written in Python
 
 ## Getting Started
+### Online Interpreter
+Try micro directly in your browser [here](https://las-r.github.io/micro-web/) (powered by [micro-ts](https://github.com/las-r/micro-ts)).
+
+### Installation
 Use `pip` (requires Python):
 ```sh
 pip install git+https://github.com/las-r/micro
